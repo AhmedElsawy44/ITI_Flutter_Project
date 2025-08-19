@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "51469888121",
+    "project_id": "iti-project-abbe3",
+    "storage_bucket": "iti-project-abbe3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51469888121:android:b7b972d8bd0e956d20c2a8",
+        "android_client_info": {
+          "package_name": "com.example.iti_flutter_projec"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "51469888121-pjssti7kec5r6i2la5pi4tfaiv41vk41.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.iti_flutter_projec",
+            "certificate_hash": "6a27bdc14cfa730d3947f836cc1897ef9551e88b"
+          }
+        },
+        {
+          "client_id": "51469888121-2pr7ga9t1hs2lrv5bflit6mdgvfmh02e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8jj1tLhqUp3hO0TsTujgTciXQr6GukOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "51469888121-2pr7ga9t1hs2lrv5bflit6mdgvfmh02e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "51469888121-d4af28pi827588k8lkv7qqg868pf93mq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.itiProject"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:51469888121:android:445314805920545f20c2a8",
+        "android_client_info": {
+          "package_name": "com.example.iti_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "51469888121-2pr7ga9t1hs2lrv5bflit6mdgvfmh02e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8jj1tLhqUp3hO0TsTujgTciXQr6GukOw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "51469888121-2pr7ga9t1hs2lrv5bflit6mdgvfmh02e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "51469888121-d4af28pi827588k8lkv7qqg868pf93mq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.itiProject"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
